@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Rose Day ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- PAGE 1 -->
+  <section class="page active" id="page1">
+    <h1>🌹 Happy Rose Day 🌹</h1>
+    <p>This rose carries my feelings for you ❤️</p>
+    <button onclick="nextPage()">Start the Journey</button>
+  </section>
+
+  <!-- PAGE 2 -->
+  <section class="page" id="page2">
+    <h1>Catch the Roses 🌹</h1>
+    <p>Click 5 roses to continue</p>
+    <div id="gameArea"></div>
+    <p id="score">Score: 0</p>
+  </section>
+
+  <!-- PAGE 3 -->
+  <section class="page" id="page3">
+    <h1>Why You’re Important 💖</h1>
+    <div class="reasons">
+      <button onclick="showReason('You make me smile 😊')">💗</button>
+      <button onclick="showReason('You understand me 🤍')">💗</button>
+      <button onclick="showReason('You are my safe place 🫶')">💗</button>
+    </div>
+    <p id="reasonText"></p>
+    <button onclick="nextPage()">One Last Thing…</button>
+  </section>
+
+  <!-- PAGE 4 -->
+  <section class="page" id="page4">
+    <h1>What are you to me? 💭</h1>
+    <button onclick="wrong()">Just a friend</button>
+    <button onclick="wrong()">Someone special</button>
+    <button onclick="correct()">My forever ❤️</button>
+    <p id="answerText"></p>
+  </section>
+
+  <!-- PAGE 5 -->
+  <section class="page" id="page5">
+    <h1>💍 Will You Be Mine Forever? 💍</h1>
+    <p>You are my rose today and always 🌹</p>
+    <button onclick="celebrate()">YES 💖</button>
+    <button onclick="celebrate()">OF COURSE 😘</button>
+    <div id="celebration"></div>
+  </section>
+
+<script src="script.js"></script>
+</body>
+</html>

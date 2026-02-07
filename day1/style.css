@@ -1,0 +1,38 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(#ffdde1, #ee9ca7);
+  text-align: center;
+  margin: 0;
+  padding: 0;
+}
+
+.page {
+  display: none;
+  padding: 50px;
+  min-height: 100vh;
+}
+
+.active {
+  display: block;
+}
+
+button {
+  padding: 12px 20px;
+  margin: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 20px;
+  background: #ff4d6d;
+  color: white;
+  cursor: pointer;
+}
+
+#gameArea {
+  position: relative;
+  height: 300px;
+}
+.rose {
+  position: absolute;
+  font-size: 30px;
+  cursor: pointer;
+}
