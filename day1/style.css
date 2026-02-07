@@ -36,3 +36,52 @@ button {
   font-size: 30px;
   cursor: pointer;
 }
+/* 🌸 Mobile View for Phones (360px) */
+@media (max-width: 360px) {
+
+  body {
+    font-size: 14px;
+  }
+
+  h1 {
+    font-size: 22px;
+    margin-bottom: 15px;
+  }
+
+  p {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .page {
+    padding: 25px 15px;
+  }
+
+  button {
+    width: 90%;
+    font-size: 15px;
+    padding: 12px;
+    margin: 8px auto;
+    display: block;
+  }
+
+  #gameArea {
+    height: 220px;
+  }
+
+  .rose {
+    font-size: 26px;
+  }
+
+  .reasons button {
+    width: 60px;
+    height: 60px;
+    font-size: 22px;
+    margin: 8px;
+  }
+
+  #celebration {
+    font-size: 18px;
+    margin-top: 20px;
+  }
+}

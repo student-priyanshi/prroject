@@ -40,12 +40,12 @@ function showReason(text) {
 
 function wrong() {
   document.getElementById("answerText").innerText =
-    "Nope 😜 Try again!";
+    "Nope 😜 Try again! Love";
 }
 
 function correct() {
   document.getElementById("answerText").innerText =
-    "Always and forever Jaan ❤️";
+    " Happy Rose Day Jaan ❤️";
   setTimeout(nextPage, 1000);
 }
 
